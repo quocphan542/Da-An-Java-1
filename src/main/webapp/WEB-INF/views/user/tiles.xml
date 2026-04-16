@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE tiles-definitions PUBLIC 
+    "-//Apache Software Foundation//DTD Tiles Configuration 3.0//EN" 
+    "http://tiles.apache.org/dtds/tiles-config_3_0.dtd">
+<tiles-definitions>
+    <definition name="user" template="/WEB-INF/views/user/index.jsp">
+    	<put-attribute name="header" value="/WEB-INF/views/user/_header.jsp" />
+        <put-attribute name="menu" value="/WEB-INF/views/user/_menu.jsp" />
+        <put-attribute name="body" value="" />
+        <put-attribute name="aside" value="/WEB-INF/views/user/_sanpham.jsp" />
+        <put-attribute name="footer" value="/WEB-INF/views/user/_footer.jsp" />
+    </definition>
+    <definition name="*/*" extends="user">
+    	<put-attribute name="body" value="/WEB-INF/views/{1}/{2}.jsp" />
+    </definition>
+</tiles-definitions>
